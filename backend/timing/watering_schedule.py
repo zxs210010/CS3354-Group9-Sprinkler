@@ -5,7 +5,7 @@ DEFAULT_TZ = "America/Chicago"
 
 def get_watering_datetime(year, month, day, hour, minute, tz_name=None):
     try:
-        timezone = ZoneInfo(tz_name or DEFAULT_TZ)
+        tz = ZoneInfo(tz_name or DEFAULT_TZ)
     except ZoneInfoNotFoundError:
         tz = ZoneInfo(DEFAULT_TZ)
     return datetime(year, month, day, hour, minute, tzinfo=tz)
