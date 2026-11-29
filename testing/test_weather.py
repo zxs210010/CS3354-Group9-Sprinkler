@@ -1,11 +1,10 @@
 """Offline tests for AquaThink's weather module."""
 import unittest
 from unittest.mock import patch
-from backend.weather_service import WeatherServiceError, get_location, get_watering_data
-
+from backend.advice.weather_service import WeatherServiceError, get_location, get_watering_data
 
 class WeatherServiceTests(unittest.TestCase):
-    @patch("weather_service._fetch_json")
+    @patch("backend.advice.weather_service._fetch_json")
     def test_location(self, fetch):
         fetch.return_value = {"results": [{"name": "Dallas", "admin1": "Texas", "country": "United States", "latitude": 32.78, "longitude": -96.80}]}
         location = get_location("Dallas", "US")
@@ -16,7 +15,7 @@ class WeatherServiceTests(unittest.TestCase):
         with self.assertRaises(WeatherServiceError):
             get_location("  ")
 
-    @patch("weather_service._fetch_json")
+    @patch("backend.advice.weather_service._fetch_json")
     def test_partner_output(self, fetch):
         fetch.side_effect = [
             {"results": [{"name": "Dallas", "country": "United States", "latitude": 32.78, "longitude": -96.80}]},
