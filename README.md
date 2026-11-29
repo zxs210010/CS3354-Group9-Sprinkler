@@ -6,11 +6,17 @@ Cole Franks
 Paul Peters
 Diep Tran
 
+## Running the App
+
 How to Use:
 
-Download Everything
+Download The Zip File and Extract it
 
 Go to Project Branch in Command Prompt
+
+cd Downloads
+cd "CS3354-Group9-Sprinkler (1)"
+cd "CS3354-Group9-Sprinkler (1)"
 
 Command Prompt: 
 
