@@ -121,7 +121,7 @@ def decode_key(key):
 # ============================================================
 
 TIME_OK = "Watering time updated successfully"
-DEFAULT_DAY = {"on": True, "time": "06:00", "gallons": 100, "minutes": 15}
+DEFAULT_DAY = {"on": False, "time": "06:00", "gallons": 100, "minutes": 15}
 
 
 def get_user_timezone(uid):
